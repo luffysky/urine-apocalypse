@@ -183,3 +183,6 @@ Added 1/2/3 keyboard shortcuts during flight, active effect duration bars, SP sh
 
 ## G08-05 boss HUD
 Moved boss HP, attack/counter countdown and danger/weakpoint lane labels into non-interactive viewport overlay. Existing combat rules unchanged. CI, visibility and physical-device verification pending.
+
+## G08-06 run summary
+Added peak combo tracking, defeated boss count, personal record flag, compact reward metrics and remaining energy. Existing result depth selector preserved. CI and device layout pending; best-depth persistence above 20m requires separate audit.
