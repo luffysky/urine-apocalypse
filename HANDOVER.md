@@ -150,3 +150,6 @@ Opt-in endless checkbox preserves default story mode. After mothership defeat at
 
 ## Regression verification
 CI 49277619425: unit tests and production build passed; browser 16 passed, 2 failed because old English heading assertion conflicts with approved Chinese title. Updated assertion; rerun pending. Endless mode still lacks dedicated browser coverage.
+
+## Endless browser regression
+Added e2e/endless.spec.mjs: verifies default story mode, opt-in, high-energy launch, final depth >20 and no page errors. Existing ending regression remains unchanged. Corrected-title CI 49278841805 still running at check; new test not yet executed. No PASS claimed.
