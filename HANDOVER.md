@@ -147,3 +147,6 @@ Opt-in endless checkbox preserves default story mode. After mothership defeat at
 
 ## G07 visual and prefetch update
 360 pooled stars, three reusable distant planets, pickup material synchronization, next segment data precomputed 6m before boundary. Rendering still switches at boundary; seamless visual preloading and transition animation pending. CI run 49277619425 in progress when checked; no PASS claimed.
+
+## Regression verification
+CI 49277619425: unit tests and production build passed; browser 16 passed, 2 failed because old English heading assertion conflicts with approved Chinese title. Updated assertion; rerun pending. Endless mode still lacks dedicated browser coverage.
