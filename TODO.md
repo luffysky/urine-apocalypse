@@ -232,3 +232,6 @@ Added reusable distinct rock/cylinder/crystal/barrier geometry and matching prev
 
 ## Arcade V0.38
 Six depth biomes, pooled 16 side decorations with six reusable geometries and biome palettes. Added boundary unit test. CI 49296950435 running at inspection. Visual/device validation and disposal audit pending; no PASS claimed.
+
+## Arcade V0.39
+Added vertical HUD minimap showing next 6m hazards and supplies, current biome and aim marker, including prefetched segment. Pending CI, mobile layout and performance validation; marker represents target aim rather than actual drop position. Full world overview not yet implemented.
