@@ -229,3 +229,6 @@ Added random life and shield supplies after first 20m, max three lives, nonstack
 
 ## Arcade V0.37
 Added reusable distinct rock/cylinder/crystal/barrier geometry and matching preview style. Generate arcade supplies once at segment prefetch and reuse on activation, avoiding rerolls. CI 49295458787 running at inspection. Scene diversity, geometry disposal audit, obstacle density, legacy test adaptation and real-device validation remain open.
+
+## Arcade V0.38
+Six depth biomes, pooled 16 side decorations with six reusable geometries and biome palettes. Added boundary unit test. CI 49296950435 running at inspection. Visual/device validation and disposal audit pending; no PASS claimed.
