@@ -90,3 +90,6 @@ V30 CI 49260175281 passed (14 browser cases). Free perfect-water simulation: 100
 
 ## V33
 V31 CI 49260522148 passed all 18 browser cases. Software-rendered CI baseline desktop 7 FPS/mobile 6 FPS, 285 geometries and 1 texture each; not physical-device benchmarks. Replaced 260 static bathroom tile meshes with three instanced batches, keeping center breakable tile separate. Added draw-call metric and geometry regression threshold <150. V32 CI 49261185674 still running; equipped simulation result unavailable. Live economy unchanged. V33 CI pending; continuous-play and formal SPEC audit remain open.
+
+## V34
+V32 and V33 CI passed (18 browser cases each). V33 measured 28 geometries vs 285, desktop 13 FPS and mobile emulation 15 FPS vs 13/13 in V32 software rendering. Equipped baseline cleared in 61 runs; free route did not clear in 100. Tuned live upgrade cost slope 75→40 and energy growth pressure .12→.20, capacity .08→.14, density .06→.12, efficiency .05→.10. Updated regression expectations, added improvement assertion and assumed 30/45/60-second timing scenarios. V34 CI pending; actual 30-minute playtime, continuous play and SPEC audit remain unverified.
