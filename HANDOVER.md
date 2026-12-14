@@ -3,3 +3,6 @@ Initial build succeeded on GitHub Actions and Vercel. User rejected primitive sc
 
 ## V4
 Particles.js HUD background initialization and cleanup, mobile HUD styling and golden 24-point trail implemented. Remote build and actual rendering not yet verified. Audio and underground flight pending.
+
+## V5
+Implemented synthesized impact audio, underground cross-section, depth-follow camera and first Earth dialogue at 6m. Scripted depth cap; material resistance, remaining energy, actual floor fracture and runtime verification pending. V4/V5 visual acceptance pending.
