@@ -114,3 +114,6 @@ User physical Android screenshots showed long scrolling controls, text selection
 
 ## R03 first pass
 R02 CI 49267149809 success. Replaced smooth underground slabs with subdivided irregular vertex-colored faceted strata, 240 instanced rubble details, closer tracking camera and lateral debris origin. Procedural geometry only, not new collision geometry. R03 CI and actual mobile visual/performance review pending.
+
+## Gameplay experience revision
+User reports single-action gameplay lacks engagement. Added selectable precision/cruise/rush main-droplet flight pacing (.35/.65/1.5), reset each launch, compact controls during flight. This is an initial interaction aid, not a complete gameplay redesign. Need active obstacle navigation, collectible routes, telegraphed dodge/weakpoint boss mechanics, natural playtime and mobile viewport verification. CI pending; branch pacing unchanged.
