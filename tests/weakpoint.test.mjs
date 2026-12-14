@@ -1,0 +1,2 @@
+import test from "node:test";import assert from "node:assert/strict";import {weakpointLane,precisionStrike,strike,bosses} from "../lib/bosses.mjs";
+test("weakpoint requires correct lane, window and skill",()=>{assert.equal(weakpointLane(0),.65);assert.equal(precisionStrike(.65,0,true,"boost"),true);assert.equal(precisionStrike(0,0,true,"boost"),false);assert.equal(precisionStrike(.65,0,false,"boost"),false);assert.equal(precisionStrike(.65,0,true,""),false);assert.ok(strike(bosses[0],35,5,"weakpoint").damage>strike(bosses[0],35,5,"drill").damage)});
