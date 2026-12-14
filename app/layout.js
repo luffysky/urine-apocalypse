@@ -1,0 +1,1 @@
+export const metadata={title:"Urine Apocalypse"};export default function Layout({children}){return <html lang="zh-Hant"><body style={{margin:0,background:"#10131b",color:"white",fontFamily:"sans-serif"}}>{children}</body></html>}
