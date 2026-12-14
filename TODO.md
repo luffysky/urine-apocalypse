@@ -199,3 +199,6 @@ Added peak combo tracking, defeated boss count, personal record flag, compact re
 
 ## G08-07 responsive layout and endless save
 Desktop/tablet and landscape flight CSS added. Removed 20m best-depth clamp from encode/decode and legacy reload; capped at MAX_SAFE_INTEGER. Added 128.65m save round-trip regression. G08 implementation scope complete; CI and device acceptance pending. G09 must verify settlement, persistence and layout.
+
+## G09-01 verification
+CI 49286278591: npm install, unit tests, production build and Chromium install PASS; browser suite in progress at inspection. Added HUD browser regression for flight overlay, hidden navigation and settlement restoration. Full acceptance remains pending.
