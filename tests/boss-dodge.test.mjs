@@ -1,0 +1,1 @@
+import test from "node:test";import assert from "node:assert/strict";import {attackLane,dodgeDamage} from "../lib/bosses.mjs";test("boss targets nearest lane and misses displaced player",()=>{assert.equal(attackLane(.5),.65);assert.equal(dodgeDamage("earth","",0,.65),0);assert.equal(dodgeDamage("earth","",.65,.65),12);assert.equal(dodgeDamage("earth","drill",.65,.65),3)});
