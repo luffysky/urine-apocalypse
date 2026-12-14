@@ -132,3 +132,6 @@ Three highlighted bonus pickups, +5 coins each, with obstacle-safe lane adjustme
 
 ## G05 impact feedback
 24 pooled rock fragments on successful obstacle destruction, stronger burst during active skills, brief camera displacement disabled under reduced-motion preference. Reset on new run. Speed lines and failed-impact feedback remain open; CI and device validation pending.
+
+## G06 targeted attacks
+Boss locks nearest lane for 1.2 seconds, HUD marks danger lane, lateral displacement >0.32 avoids damage; existing skill counters retained. Added unit test. Automatic damage against boss remains; active counterattack, scene telegraph, speed lines and failed-impact feedback pending. CI/device not verified.
