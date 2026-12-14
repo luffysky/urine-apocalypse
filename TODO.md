@@ -61,3 +61,6 @@ V18 CI 49250979854 passed. Added attack warning, matching skill 75% damage reduc
 
 ## V20 / D06
 V19 CI 49251472798 passed. Added 30 voices, five reward events, ten headlines, three complaints, persistent collection and 人機共犯 achievement; integrated settlement and collection UI. Three tests added. Content is post-run, not live dialogue; events currently coin bonuses only, full achievement set and dedicated news/complaint archive UI pending. V20 CI and browser verification pending.
+
+## V21
+V20 CI 49252215995 passed. Added 12 achievement rules, live dialogue with 2.2s cooldown and depth priority, one flight event opportunity at 2m, three energy effects, persistent live collection on settlement, achievement/news/complaint expandable archives. Three tests added. V21 CI and browser validation pending. Live dialogue is text only; flight event can replace current dialogue; archive UI basic. D06 not formally accepted.
