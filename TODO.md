@@ -97,3 +97,6 @@ V29 CI 49259644835 passed with 14 browser cases. V30 run 49260175281 unit tests 
 
 ## V32
 V30 CI 49260175281 passed (14 browser cases). Free perfect-water simulation: 100 runs, first depth 5.8076923, final depth 17.3299392, no clear. V31 CI 49260522148 still running at check. Added equipped/paid-drink strategy comparison without altering live economy, one model test, expanded live skill debit test to split/drill/insufficient SP. V32 CI pending. Balance target remains open; continuous play and formal SPEC acceptance not completed.
+
+## V33
+V31 CI 49260522148 passed all 18 browser cases. Software-rendered CI baseline desktop 7 FPS/mobile 6 FPS, 285 geometries and 1 texture each; not physical-device benchmarks. Replaced 260 static bathroom tile meshes with three instanced batches, keeping center breakable tile separate. Added draw-call metric and geometry regression threshold <150. V32 CI 49261185674 still running; equipped simulation result unavailable. Live economy unchanged. V33 CI pending; continuous-play and formal SPEC audit remain open.
