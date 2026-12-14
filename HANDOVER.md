@@ -180,3 +180,6 @@ Added per-run combo and collected bonus coins HUD, reset per launch, pickup and 
 
 ## G08-04 skill controls
 Added 1/2/3 keyboard shortcuts during flight, active effect duration bars, SP shortage labels and reset on launch/settlement. Existing skill balance unchanged; duration is not a new cooldown restriction. CI and keyboard/mobile regression pending.
+
+## G08-05 boss HUD
+Moved boss HP, attack/counter countdown and danger/weakpoint lane labels into non-interactive viewport overlay. Existing combat rules unchanged. CI, visibility and physical-device verification pending.
