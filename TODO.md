@@ -43,3 +43,6 @@ Repeated split now preserves up to eight branch models (SP-limited). Added 60 la
 
 ## V14 / D04
 V13 CI 49249096492 passed. Added five chapter thresholds, live chapter HUD, scene background tint, persistent unlocks and one-time milestone rewards. Two tests added. Thresholds 0/2/6/12/20m are prototype compression, not final geological scale. Distinct chapter geometry, core and Earth destruction sequence, bosses, browser verification and balance remain pending. V14 CI pending.
+
+## V15
+V14 CI 49249563492 passed. Added modular chapter scene groups: underground pipes, 36 mineral crystals, seven animated lava rings, emissive core and heat light, stylized Earth globe. Integrated chapter visibility and animation. These are procedural props, not independent collision maps or final art. Earth destruction, heat particles, chapter transitions and runtime verification remain pending. V15 CI pending; no new tests.
