@@ -1,2 +1,2 @@
 # Handover
-Initial Next.js / Three.js scene: primitive toilet, golden drop, timed fall and visual disappearance of bowl. Not physical fracture. Remote build and browser verification pending. VR roadmap in docs/VR.md.
+Initial build succeeded on GitHub Actions and Vercel. User rejected primitive scene quality. V2 replaces toilet geometry and adds tiled bathroom, shadows and 48 animated shards. V3 adds 96 spatial dust particles, expanding ring and camera approach. particles.js 2.0.0 declared but not initialized. Latest build and visual review pending. No claim of physical fracture or formal acceptance. VR and Heaven boss are future scope.
