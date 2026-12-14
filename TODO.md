@@ -88,3 +88,6 @@ V27 CI run 49258030035 job 151544593093: npm test, production build and Playwrig
 
 ## V29
 V28 CI 49259001246 passed. Fixed boss encounter detection and settlement gate to consider deepest split branch. Added distinct synthesized boss attack sounds. Added high-energy seeded full-clear and repeat-clear browser scenario in both projects; checks all boss wins, chapter 4, earth clear counter and reduced repeat rewards. V29 CI pending. This is not natural progression or visual animation validation; branch gate clamping, skill interaction coverage and performance still pending.
+
+## V30
+V29 CI 49259644835 was still running when checked. Added next-boss depth gate for main and split droplets, regression test, and deterministic zero-start progression simulation with perfect free-water shots, boss costs, milestone rewards and one balanced upgrade per run. Simulation omits timed counterattacks, skills, events and actual play duration; not proof of 30-minute target. V30 CI pending. Skill UI and performance acceptance remain open.
