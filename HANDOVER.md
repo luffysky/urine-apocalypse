@@ -9,3 +9,6 @@ Implemented synthesized impact audio, underground cross-section, depth-follow ca
 
 ## V6
 Charge-dependent energy budget and per-meter resistance (12/35/65), depth cap derived from available energy, live remaining energy and conditional Earth dialogue implemented. Values provisional; floor fracture, frame-independent simulation and automated tests pending.
+
+## V7
+Implemented reusable physics, four unit tests, energy-dependent underground speed, floor opening, energy HUD, result and local best. CI execution and visual verification pending. Material-specific particles and concrete debris remain open.
