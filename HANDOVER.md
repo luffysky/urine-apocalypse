@@ -228,3 +228,6 @@ Added vertical HUD minimap showing next 6m hazards and supplies, current biome a
 
 ## Multi-location expansion
 Approved planning: see docs/LOCATIONS_SPEC.md M01–M12. First release bathroom/forest/snow/volcano. Finish arcade regression before integrating expansion. All M items planned, not implemented; unlock thresholds provisional.
+
+## Arcade V0.40
+Moving boss attack waves from 10m every 5m, locked lane and 1.5m warning, shield/life damage, skill-assisted dodge +50 coins, danger lane overlay and unit test. R09 partial: boss HP, models, distinct attacks and integration tests pending. CI/device unverified. M01–M12 remain planned.
