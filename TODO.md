@@ -10,3 +10,6 @@
 - [ ] Improve HUD, droplet trail, underground flight and audio
 - [ ] D03 progression
 - [ ] Formal acceptance (0/45)
+
+## V4
+Particles.js HUD background initialization and cleanup, mobile HUD styling and golden 24-point trail implemented. Remote build and actual rendering not yet verified. Audio and underground flight pending.
