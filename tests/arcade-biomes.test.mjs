@@ -1,0 +1,1 @@
+import test from "node:test";import assert from "node:assert/strict";import {biomeAt,biomes} from "../lib/arcade-biomes.mjs";test("biomes switch at depth boundaries and remain in space",()=>{for(const b of biomes)assert.equal(biomeAt(b.depth),b);assert.equal(biomeAt(3.99),biomes[0]);assert.equal(biomeAt(10000),biomes[5])});
