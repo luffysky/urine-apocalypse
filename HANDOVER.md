@@ -144,3 +144,6 @@ Added generateSegment, segmentWindow and spaceStep pure functions, plus three un
 
 ## G07 integration prototype
 Opt-in endless checkbox preserves default story mode. After mothership defeat at 20m, spaceStep advances beyond boundary; existing pickup and obstacle mesh pools are repositioned per segment. Settlement retains actual depth. Space background only; dedicated space art, prefetch rendering, pickup material synchronization, CI and browser/device validation remain pending.
+
+## G07 visual and prefetch update
+360 pooled stars, three reusable distant planets, pickup material synchronization, next segment data precomputed 6m before boundary. Rendering still switches at boundary; seamless visual preloading and transition animation pending. CI run 49277619425 in progress when checked; no PASS claimed.
