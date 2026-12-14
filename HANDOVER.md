@@ -81,3 +81,6 @@ V28 CI 49259001246 passed. Fixed boss encounter detection and settlement gate to
 
 ## V30
 V29 CI 49259644835 was still running when checked. Added next-boss depth gate for main and split droplets, regression test, and deterministic zero-start progression simulation with perfect free-water shots, boss costs, milestone rewards and one balanced upgrade per run. Simulation omits timed counterattacks, skills, events and actual play duration; not proof of 30-minute target. V30 CI pending. Skill UI and performance acceptance remain open.
+
+## V31
+V29 CI 49259644835 passed with 14 browser cases. V30 run 49260175281 unit tests and build passed, browser tests still running; logs unavailable (404). Added hidden canvas size guard and render skip, oscillator/gain disconnect on end, FPS and renderer geometry/texture counters, two browser scenarios per project for tab-switch resource stability and live boost SP debit. V31 CI pending. GPU counters do not measure total heap or physical device performance; natural progression duration and full skill counter coverage remain open.
