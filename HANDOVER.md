@@ -57,3 +57,6 @@ V20 CI 49252215995 passed. Added 12 achievement rules, live dialogue with 2.2s c
 
 ## V22 / D07
 V21 CI 49252890203 passed. Added responsive dark/gold shell, five navigation tabs, desktop two-column gameplay, mobile layout, wallet header, gameplay-only controls, keyboard hold/release instead of fixed perfect charge, and charge RAF cleanup. Existing renderer stays mounted. V22 CI and browser verification pending; shop cards, visual skill tree, i18n and save hardening remain. No new tests.
+
+## V23
+V22 CI 49253405711 passed. Added four drink cards, three equipment cards, six attribute cards with costs/effects, three connected evolution paths, achievement rows and dedicated result panel. CSS procedural icons only; no final art, skill icons or actual tab transition yet. V23 CI and browser verification pending. No new tests.
