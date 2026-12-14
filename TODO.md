@@ -52,3 +52,6 @@ V15 CI 49249816691 passed. Added nine procedural fracture lines, 64 planet fragm
 
 ## V17
 Added three boss definitions, proportional armor, energy damage, skill modifiers, HUD and first-win rewards. Initial encounter integration; boss models, encounter edge cases, split interaction, balance and browser validation pending. Three tests added; V17 CI pending. V16 CI was in progress at initial check.
+
+## V18
+V16 CI 49250545847 and V17 CI 49250756773 passed. Added procedural boss models, scale-in entrance, rotating mothership portal, periodic energy counterattacks (3/12/20 every 1.2 seconds), battle status and HUD cleanup on victory. V18 CI pending. Models are placeholders; no actual teleport sequence, independent collision, distinct attack animations or split branch combat yet. No new tests this round.
