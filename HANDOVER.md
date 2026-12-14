@@ -192,3 +192,6 @@ Desktop/tablet and landscape flight CSS added. Removed 20m best-depth clamp from
 
 ## G09-01 verification
 CI 49286278591: npm install, unit tests, production build and Chromium install PASS; browser suite in progress at inspection. Added HUD browser regression for flight overlay, hidden navigation and settlement restoration. Full acceptance remains pending.
+
+## G09-01 PASS / G09-02 and 03 coverage
+CI 49286278591 completed successfully including unit, build and browser suite. Added runner-controls browser test for mouse/touch drag and keyboard skill SP debit. New HUD CI 49287220032 still running at inspection; new controls regression not yet verified.
