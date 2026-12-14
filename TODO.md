@@ -22,3 +22,6 @@ Charge-dependent energy budget and per-meter resistance (12/35/65), depth cap de
 
 ## V7
 Implemented reusable physics, four unit tests, energy-dependent underground speed, floor opening, energy HUD, result and local best. CI execution and visual verification pending. Material-specific particles and concrete debris remain open.
+
+## D03 V8
+V7 CI run 49247670338 succeeded. Added four drinks, coin rewards, pressure upgrade, persistent profile, active-run launch lock and four economy tests. V8 CI and browser verification pending. Six-meter cap remains; other five stats, equipment, skills and material particles pending. Prices provisional.
