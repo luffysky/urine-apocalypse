@@ -85,3 +85,6 @@ V26 CI 49256830347 passed. Fixed nonfinite boss effect transforms. Added Playwri
 
 ## V28
 V27 CI run 49258030035 job 151544593093: npm test, production build and Playwright step all passed. Added four progression/save browser scenarios across desktop and mobile (8 additional cases): equipment debit, six attribute upgrades and persistence, evolution prerequisites and EP debit, save download/import/invalid rejection, corrupted primary backup recovery. Seeded local profiles are test fixtures, not earned progression. V28 CI pending. Boss ending, performance and physical devices remain unverified.
+
+## V29
+V28 CI 49259001246 passed. Fixed boss encounter detection and settlement gate to consider deepest split branch. Added distinct synthesized boss attack sounds. Added high-energy seeded full-clear and repeat-clear browser scenario in both projects; checks all boss wins, chapter 4, earth clear counter and reduced repeat rewards. V29 CI pending. This is not natural progression or visual animation validation; branch gate clamping, skill interaction coverage and performance still pending.
