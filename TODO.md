@@ -196,3 +196,6 @@ Moved boss HP, attack/counter countdown and danger/weakpoint lane labels into no
 
 ## G08-06 run summary
 Added peak combo tracking, defeated boss count, personal record flag, compact reward metrics and remaining energy. Existing result depth selector preserved. CI and device layout pending; best-depth persistence above 20m requires separate audit.
+
+## G08-07 responsive layout and endless save
+Desktop/tablet and landscape flight CSS added. Removed 20m best-depth clamp from encode/decode and legacy reload; capped at MAX_SAFE_INTEGER. Added 128.65m save round-trip regression. G08 implementation scope complete; CI and device acceptance pending. G09 must verify settlement, persistence and layout.
