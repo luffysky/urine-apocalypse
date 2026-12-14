@@ -49,3 +49,6 @@ V14 CI 49249563492 passed. Added modular chapter scene groups: underground pipes
 
 ## V16
 V15 CI 49249816691 passed. Added nine procedural fracture lines, 64 planet fragments, expanding blast, 96 heat particles, four-second ending camera and dialogue, persistent Earth clear count. Existing milestone bonus retained. Fracture is visual substitution, not physical mesh fracture; no boss yet. V16 CI and real browser playback pending. No new automated tests.
+
+## V17
+Added three boss definitions, proportional armor, energy damage, skill modifiers, HUD and first-win rewards. Initial encounter integration; boss models, encounter edge cases, split interaction, balance and browser validation pending. Three tests added; V17 CI pending. V16 CI was in progress at initial check.
