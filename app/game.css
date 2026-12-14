@@ -37,3 +37,5 @@
 .ua-lives{display:flex;gap:7px;color:#ff626d;font-size:25px;text-shadow:0 2px 8px #000}.ua-lives [data-lost=true]{color:#62636c}.ua-tutorial{position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);width:max-content;max-width:90%;padding:14px 20px;background:#101722e8;border:1px solid #e9c46a;border-radius:12px;color:#ffe5a0;text-align:center;font-size:22px;font-weight:800}.ua-tutorial small{display:block;font-size:12px;margin-top:6px;color:white}
 
 .ua-minimap{position:absolute;right:8px;top:80px;width:68px;padding:5px;background:#101722c9;border:1px solid #ffffff30;border-radius:8px;text-align:center;pointer-events:none}.ua-minimap svg{display:block;width:100%;height:108px}.ua-minimap small{display:block;font-size:10px;color:#e9d6a5;white-space:nowrap}
+
+.ua-arcade-boss{position:absolute;top:48px;left:50%;transform:translateX(-50%);width:44%;max-width:220px;text-align:center;background:#17111dd9;padding:5px;border-radius:8px;color:#ffd4d4;pointer-events:none}.ua-arcade-boss progress{display:block;width:100%;height:7px;accent-color:#ff626d}.ua-arcade-boss small{font-size:10px}
