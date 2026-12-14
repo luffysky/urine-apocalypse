@@ -1,2 +1,5 @@
 # Handover
 Initial build succeeded on GitHub Actions and Vercel. User rejected primitive scene quality. V2 replaces toilet geometry and adds tiled bathroom, shadows and 48 animated shards. V3 adds 96 spatial dust particles, expanding ring and camera approach. particles.js 2.0.0 declared but not initialized. Latest build and visual review pending. No claim of physical fracture or formal acceptance. VR and Heaven boss are future scope.
+
+## V4
+Particles.js HUD background initialization and cleanup, mobile HUD styling and golden 24-point trail implemented. Remote build and actual rendering not yet verified. Audio and underground flight pending.
