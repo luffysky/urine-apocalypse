@@ -171,3 +171,6 @@ CI 49279006744: 18 browser passes, 2 endless settlement timeouts. Added live dep
 
 ## G07 visual overlap
 Added reusable preview pool (18 pickups, 4 obstacles) for next segment within 6m lookahead; active collision route remains unchanged until boundary. Corridor follows space segment. CI 49281792890 in progress; visual continuity and boundary collision still require verification.
+
+## G08 immersive HUD first pass
+Flight-only layout hides navigation and charge controls on mobile, expands viewport, overlays live depth/energy/dialogue, retains steering, pace, skill and boss controls. Browser and physical-device verification pending.
