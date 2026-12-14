@@ -153,3 +153,6 @@ CI 49277619425: unit tests and production build passed; browser 16 passed, 2 fai
 
 ## Endless browser regression
 Added e2e/endless.spec.mjs: verifies default story mode, opt-in, high-energy launch, final depth >20 and no page errors. Existing ending regression remains unchanged. Corrected-title CI 49278841805 still running at check; new test not yet executed. No PASS claimed.
+
+## G07 transition
+Added 1.2s starfield fade, delayed planet reveal and one-time space arrival audio/text. Movement remains active. Full Earth fracture transition in endless mode and seamless visual segment preloading remain open. CI 49278841805 still running when checked.
