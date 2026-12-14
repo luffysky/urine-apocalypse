@@ -72,3 +72,6 @@ V25 CI 49256301685 passed. Extended dynamic HUD and combat translation, live dia
 
 ## V27
 V26 CI 49256830347 passed. Fixed nonfinite boss effect transforms. Added Playwright desktop and Pixel 7 Chromium projects, navigation/language persistence and charge/settlement smoke tests, real CDP touch input, CI browser installation and failure traces. Four browser cases configured; results pending. D07/D08 acceptance remains open; full purchase, save import, boss/ending and performance coverage pending.
+
+## V28
+V27 CI run 49258030035 job 151544593093: npm test, production build and Playwright step all passed. Added four progression/save browser scenarios across desktop and mobile (8 additional cases): equipment debit, six attribute upgrades and persistence, evolution prerequisites and EP debit, save download/import/invalid rejection, corrupted primary backup recovery. Seeded local profiles are test fixtures, not earned progression. V28 CI pending. Boss ending, performance and physical devices remain unverified.
