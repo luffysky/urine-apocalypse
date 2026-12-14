@@ -46,3 +46,6 @@ V13 CI 49249096492 passed. Added five chapter thresholds, live chapter HUD, scen
 
 ## V15
 V14 CI 49249563492 passed. Added modular chapter scene groups: underground pipes, 36 mineral crystals, seven animated lava rings, emissive core and heat light, stylized Earth globe. Integrated chapter visibility and animation. These are procedural props, not independent collision maps or final art. Earth destruction, heat particles, chapter transitions and runtime verification remain pending. V15 CI pending; no new tests.
+
+## V16
+V15 CI 49249816691 passed. Added nine procedural fracture lines, 64 planet fragments, expanding blast, 96 heat particles, four-second ending camera and dialogue, persistent Earth clear count. Existing milestone bonus retained. Fracture is visual substitution, not physical mesh fracture; no boss yet. V16 CI and real browser playback pending. No new automated tests.
