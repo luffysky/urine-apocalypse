@@ -28,3 +28,6 @@ V7 CI run 49247670338 succeeded. Added four drinks, coin rewards, pressure upgra
 
 ## V9
 V8 CI 49247841775 passed. Extended underground to 20m and ten layers; implemented all six upgrade controls and effects, added three tests. V9 CI and browser validation pending. Equipment, SP, skills, material-specific debris and charge HUD range synchronization pending. Balance provisional.
+
+## V10
+V9 CI 49248269815 passed. Three equipment entries, persistent ownership/equip, 100 SP per run, three active skill buttons and energy bonuses implemented; boost has temporary speed effect. Split/drill are placeholders for distinct physical effects. Two new tests. V10 CI/runtime pending. Evolution tree and balance remain open.
