@@ -79,3 +79,6 @@ V24 CI 49255197014 passed. Added zh-TW/zh-CN/en dictionary, persisted language s
 
 ## V26
 V25 CI 49256301685 passed. Extended dynamic HUD and combat translation, live dialogue, save messages, attribute descriptions and event names; added three SVG skill icons and material-dependent oscillator waveforms. One dynamic translation test added. V26 CI/browser pending; remaining untranslated labels/material names and dedicated boss sound design require audit. D07 not formally accepted.
+
+## V27
+V26 CI 49256830347 passed. Fixed nonfinite boss effect transforms. Added Playwright desktop and Pixel 7 Chromium projects, navigation/language persistence and charge/settlement smoke tests, real CDP touch input, CI browser installation and failure traces. Four browser cases configured; results pending. D07/D08 acceptance remains open; full purchase, save import, boss/ending and performance coverage pending.
