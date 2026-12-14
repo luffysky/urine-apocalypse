@@ -177,3 +177,6 @@ Flight-only layout hides navigation and charge controls on mobile, expands viewp
 
 ## G08-03 live rewards
 Added per-run combo and collected bonus coins HUD, reset per launch, pickup and destruction reward animation, reduced-motion fade. Earlier CI 49281792890 passed; current HUD visual and regression tests pending. Counter excludes settlement-only rewards.
+
+## G08-04 skill controls
+Added 1/2/3 keyboard shortcuts during flight, active effect duration bars, SP shortage labels and reset on launch/settlement. Existing skill balance unchanged; duration is not a new cooldown restriction. CI and keyboard/mobile regression pending.
