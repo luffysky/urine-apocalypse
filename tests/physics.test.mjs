@@ -9,3 +9,5 @@ test("extended depth",()=>{assert.ok(depthForEnergy(250)>6);assert.equal(depthFo
 test("incremental material boundary",()=>assert.equal(materialCost(1,3),47));
 test("drill reduces consumption",()=>{const a=stepPenetration(2,100,.05),b=stepPenetration(2,100,.05,.65);assert.equal(a.depth,b.depth);assert.ok(b.energy>a.energy)});
 test("incremental exhaustion",()=>{const a=stepPenetration(2,.01,.05);assert.ok(a.energy<1e-8);assert.ok(a.depth>2)});
+
+test("boss gate stops high energy without consuming beyond boundary",()=>{const x=stepPenetration(11.9,100000,.05,1,1,12);assert.equal(x.depth,12);assert.ok(x.energy>99900)});
