@@ -96,3 +96,6 @@ V32 and V33 CI passed (18 browser cases each). V33 measured 28 geometries vs 285
 
 ## V35
 V34 CI 49262279189 failed new stats assertion; corrected floating-point tolerance and synchronized updated stat percentages in all three locale strings. Model output free route 35 runs, equipped route 20 runs, estimated 10/15/20 minutes at assumed 30/45/60 seconds per run. Extended ending E2E to three consecutive clears and reload persistence. V35 CI pending. No actual timed natural playthrough, physical device benchmark or formal SPEC audit yet.
+
+## V36
+V35 CI 49263016235 verified 45/45 unit and 18/18 browser tests, build success. Restored original TEST_PLAN from SPEC archive and created docs/ACCEPTANCE.md mapping all 45 IDs. Formal PASS 1/45 (B08); other items partial, gap or not run. Prior 0/45 historical checklist retained for history. Priority gaps: aiming/steering, two endings, quality settings, accessibility, physical device performance, typecheck and latest deployment. No new runtime changes this round.
