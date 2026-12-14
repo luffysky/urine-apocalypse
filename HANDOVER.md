@@ -123,3 +123,6 @@ Original launch now transitions into downward tracking view; canvas drag steers 
 
 ## Vertical runner corrective pass
 Screen-aligned underground camera, lane separators, accelerated lateral response, adjusted launch camera. Existing physics and finite chapter gates retained. Rendering/input correction, not a separate runner engine. CI and physical device acceptance pending.
+
+## Runner G03/G04
+Randomized finite routes and safe pickup lanes integrated. Combo bonus +15 coins every third consecutive pickup; missed pickup resets streak. Upcoming obstacles within 2m pulse red. Four runner unit tests authored; CI/device validation pending. Special paths, dedicated impact FX and endless generation remain open.
