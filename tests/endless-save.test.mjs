@@ -1,0 +1,2 @@
+import test from "node:test";import assert from "node:assert/strict";import {encodeSave,decodeSave,persistSave,loadSave} from "../lib/save.mjs";import {initial} from "../lib/economy.mjs";
+test("endless best survives export and storage",()=>{const p=typeof initial==="function"?initial():initial;const depth=128.65;assert.equal(decodeSave(encodeSave(p,depth)).best,depth);const map=new Map();const storage={getItem:k=>map.get(k),setItem:(k,v)=>map.set(k,v)};persistSave(storage,p,depth);assert.equal(loadSave(storage).best,depth)});
