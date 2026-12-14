@@ -135,3 +135,6 @@ Three highlighted bonus pickups, +5 coins each, with obstacle-safe lane adjustme
 
 ## G06 targeted attacks
 Boss locks nearest lane for 1.2 seconds, HUD marks danger lane, lateral displacement >0.32 avoids damage; existing skill counters retained. Added unit test. Automatic damage against boss remains; active counterattack, scene telegraph, speed lines and failed-impact feedback pending. CI/device not verified.
+
+## G06 counter window
+World-space translucent danger lane and 650ms post-dodge counter window. Active skill during window uses drill damage factor for main strike; existing automatic attacks retained. Dedicated weak-point targeting, tests and device validation pending.
