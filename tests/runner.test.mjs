@@ -8,3 +8,8 @@ test("collision uses generated route",()=>{const r=generateRoute(()=>.5);assert.
 import {collectCombo,obstacleWarning} from "../lib/runner.mjs";
 test("every third pickup rewards combo and misses reset it",()=>{assert.deepEqual(collectCombo(2,true,0),{streak:3,coins:25,energy:0});assert.equal(collectCombo(3,false,1).streak,0)});
 test("warning only flags upcoming unbroken obstacle",()=>{const r=generateRoute(()=>.5).obstacles;assert.equal(obstacleWarning(r,1).id,r[0].id);assert.equal(obstacleWarning(r,1,[r[0].id]),null)});
+
+import {generateSegment,segmentWindow,spaceStep} from "../lib/runner.mjs";
+test("endless segments offset positions and isolate obstacle IDs",()=>{const a=generateSegment(0,()=>.5),b=generateSegment(1,()=>.5);assert.equal(b.obstacles[0].depth-a.obstacles[0].depth,20);assert.notEqual(a.obstacles[0].id,b.obstacles[0].id);assert.ok(b.obstacles[0].cost>a.obstacles[0].cost)});
+test("lookahead spans boundary and retires previous segment",()=>{assert.deepEqual(segmentWindow(18),[0,1]);assert.deepEqual(segmentWindow(21),[1])});
+test("space travel exceeds story limit without negative energy",()=>{assert.ok(spaceStep(20,100,.05).depth>20);assert.equal(spaceStep(20,0,.05).depth,20)});
