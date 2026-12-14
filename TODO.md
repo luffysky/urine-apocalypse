@@ -217,3 +217,6 @@ Found validateProfile discarded endings recorded by recordEnding. Added allowlis
 
 ## Arcade pivot
 Default three-life continuous runner, free steering, first-run swipe tutorial, obstacle collisions consume lives, legacy mode selectable. Arcade bypasses story boss gates; existing story tests must explicitly select legacy mode. CI and actual device testing pending; downward swipe boost and arcade boss integration remain open. G09 paused for new acceptance scope.
+
+## Arcade V0.34
+Added downward swipe boost (1.2s, double travel), collision recovery (1s), red damage flash and tutorial text. Added unit regression. CI 49292740200 still running at inspection; legacy browser tests need mode selection and arcade integration coverage. Physical gesture verification pending.
