@@ -27,3 +27,6 @@ V10 CI 49248524227 passed. Six evolution nodes with EP earned every three comple
 
 ## V12
 V11 CI 49248720209 passed. Incremental resistance, drill 35% cost reduction, two independent split depth/energy budgets, deepest branch settlement, skill-colored particles and control HUD synchronization implemented. Three tests added. V12 CI/runtime pending. Split uses layered resistance, not object collision; repeated split replaces prior branches. Economy balance and material debris pending.
+
+## V13
+Repeated split now preserves up to eight branch models (SP-limited). Added 60 layer-colored debris particles and layer transition sound. Three economy regression tests added. V12 CI was in progress at first check; V13 CI and browser validation pending. No full object collision or dynamic mesh destruction yet. D04 not started.
