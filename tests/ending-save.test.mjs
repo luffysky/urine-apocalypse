@@ -1,0 +1,2 @@
+import test from "node:test";import assert from "node:assert/strict";import {initial} from "../lib/economy.mjs";import {recordEnding} from "../lib/endings.mjs";import {encodeSave,decodeSave} from "../lib/save.mjs";
+test("unlocked endings survive save round trip without duplicates",()=>{let p=recordEnding(initial(),"apocalypse");p=recordEnding(p,"earthSurvives");p=recordEnding(p,"apocalypse");const s=decodeSave(encodeSave(p,128.65));assert.deepEqual(s.profile.endings,["apocalypse","earthSurvives"]);assert.equal(s.best,128.65)});
