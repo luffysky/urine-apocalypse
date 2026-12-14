@@ -13,3 +13,5 @@
 }
 
 .ua-shell[data-tab=play] .ua-stage,.ua-shell[data-tab=play] .ua-actions,.ua-shell[data-tab=play] .ua-actions *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}.ua-actions button{touch-action:none}
+
+.ua-world canvas{touch-action:none;cursor:grab;display:block}.ua-world canvas:active{cursor:grabbing}.ua-shell .ua-view-reset{position:absolute;right:10px;top:10px;min-height:36px;width:36px;padding:0;background:#101620b8;font-size:23px;z-index:2}
