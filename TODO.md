@@ -226,3 +226,6 @@ Four obstacle variants with different scale/color and collision radius, distance
 
 ## Arcade V0.36
 Added random life and shield supplies after first 20m, max three lives, nonstacking shield absorbs collision, HUD shield indicator, unit regression. CI 49294471137 still running at inspection. Preview supply type may differ before segment activation; synchronize next iteration. Obstacle density and independent geometry still pending. No new PASS claimed.
+
+## Arcade V0.37
+Added reusable distinct rock/cylinder/crystal/barrier geometry and matching preview style. Generate arcade supplies once at segment prefetch and reuse on activation, avoiding rerolls. CI 49295458787 running at inspection. Scene diversity, geometry disposal audit, obstacle density, legacy test adaptation and real-device validation remain open.
