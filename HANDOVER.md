@@ -60,3 +60,6 @@ V21 CI 49252890203 passed. Added responsive dark/gold shell, five navigation tab
 
 ## V23
 V22 CI 49253405711 passed. Added four drink cards, three equipment cards, six attribute cards with costs/effects, three connected evolution paths, achievement rows and dedicated result panel. CSS procedural icons only; no final art, skill icons or actual tab transition yet. V23 CI and browser verification pending. No new tests.
+
+## V24
+V23 CI 49253876039 passed. Added version 2 save schema, legacy migration, previous valid backup, validation, JSON export/import with overwrite confirmation, audio volume/mute and persisted preference schema. Four tests added. Language preference schema exists but translation and language selector not yet implemented. V24 CI/browser verification pending. Import is local only, not anti-cheat; storage failures may prevent persistence. D07 remains open.
