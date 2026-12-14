@@ -8,6 +8,6 @@ test("opt-in endless mode crosses Earth boundary",async({page})=>{
  await expect(mode).not.toBeChecked();await mode.check();
  const launch=page.getByRole("button",{name:"按住蓄力，放開發射"});
  await expect(launch).toBeEnabled();await launch.focus();await page.keyboard.down("Space");await page.waitForTimeout(1850);await page.keyboard.up("Space");
- await expect.poll(async()=>{const text=await page.locator(".ua-result strong").textContent({timeout:1000}).catch(()=>null);return parseFloat(text)||0},{timeout:150000}).toBeGreaterThan(20);
+ await expect.poll(async()=>Number(await page.locator(".ua-world").getAttribute("data-depth"))||0,{timeout:150000}).toBeGreaterThan(20);
  expect(errors).toEqual([]);
 });
