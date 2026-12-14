@@ -1,1 +1,1 @@
-export const metadata={title:"Urine Apocalypse"};export default function Layout({children}){return <html lang="zh-Hant"><body style={{margin:0,background:"#10131b",color:"white",fontFamily:"sans-serif"}}>{children}</body></html>}
+export const metadata={title:"我就尿個尿怎麼把地球尿沒了 | URINE APOCALYPSE"};export default function Layout({children}){return <html lang="zh-Hant"><body style={{margin:0,background:"#10131b",color:"white",fontFamily:"sans-serif"}}>{children}</body></html>}
