@@ -121,3 +121,6 @@ V37/V38 CI still running at check. Added mothership invasion dialogue, once-per-
 
 ## R01/R02 visual rework
 User physical Android screenshots showed long scrolling controls, text selection on hold and unsatisfactory bathroom art. Added portrait viewport layout, compact skills, result overlay, touch selection prevention and first-person camera. R02 adds rounded tank geometry, ceramic clearcoat, warm lights, tile variation, shelf props and tapered droplet geometry. Procedural art only; CI, actual device screenshot, long press and visual approval pending. R03 underground and R04 HUD redesign remain open.
+
+## R03 first pass
+R02 CI 49267149809 success. Replaced smooth underground slabs with subdivided irregular vertex-colored faceted strata, 240 instanced rubble details, closer tracking camera and lateral debris origin. Procedural geometry only, not new collision geometry. R03 CI and actual mobile visual/performance review pending.
