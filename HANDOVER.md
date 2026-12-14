@@ -30,3 +30,6 @@ V11 CI 49248720209 passed. Incremental resistance, drill 35% cost reduction, two
 
 ## V13
 Repeated split now preserves up to eight branch models (SP-limited). Added 60 layer-colored debris particles and layer transition sound. Three economy regression tests added. V12 CI was in progress at first check; V13 CI and browser validation pending. No full object collision or dynamic mesh destruction yet. D04 not started.
+
+## V14 / D04
+V13 CI 49249096492 passed. Added five chapter thresholds, live chapter HUD, scene background tint, persistent unlocks and one-time milestone rewards. Two tests added. Thresholds 0/2/6/12/20m are prototype compression, not final geological scale. Distinct chapter geometry, core and Earth destruction sequence, bosses, browser verification and balance remain pending. V14 CI pending.
