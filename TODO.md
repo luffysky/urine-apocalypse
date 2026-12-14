@@ -130,3 +130,6 @@ User reports single-action gameplay lacks engagement. Added selectable precision
 
 ## Integrated Pee Run G02/G03 prototype
 Original launch now transitions into downward tracking view; canvas drag steers during underground flight, camera drag remains before launch. 18 randomized lane pickups per run (gold +10, energy +25), collected by swept depth crossing and lateral proximity. Standalone prototype retained at /pee-run but removed from main header. Existing finite 20m chapter/boss gates remain; infinite generation, telegraphed obstacles, touch/CI and balance verification pending.
+
+## Vertical runner corrective pass
+Screen-aligned underground camera, lane separators, accelerated lateral response, adjusted launch camera. Existing physics and finite chapter gates retained. Rendering/input correction, not a separate runner engine. CI and physical device acceptance pending.
