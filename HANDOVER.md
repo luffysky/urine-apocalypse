@@ -201,3 +201,6 @@ CI 49287220032 and 49287922533 completed successfully, including HUD and mouse/t
 
 ## G09-03/04 combat and G09-05 persistence
 CI 49289310619 success including four new combat regressions. G09-03 automated acceptance PASS; G09-04 combat logic PASS, integrated timed dodge remains pending. Fixed settlement order so canonical save includes current best, preserving record badge; added canonical save assertion to ending browser test. Endless crossing previously covered, full endless settlement still pending.
+
+## G09-05/06 ending persistence audit
+Found validateProfile discarded endings recorded by recordEnding. Added allowlisted endings to canonical save and regression for both endings and 128.65m best. Prior CI 49291504317 still running at inspection. Full endless settlement and integrated timed boss dodge remain pending.
