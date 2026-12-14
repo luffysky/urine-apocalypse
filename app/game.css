@@ -11,3 +11,5 @@
 .ua-shell[data-tab=play] .ua-actions{padding:2px 0;position:static;font-size:12px}.ua-shell[data-tab=play] .ua-actions>button{min-height:34px;margin:2px;padding:4px!important}.ua-shell[data-tab=play] .ua-actions>button[style]{max-width:none!important;font-size:15px!important;min-height:42px}.ua-shell[data-tab=play] .ua-skills{margin-top:3px!important}.ua-shell[data-tab=play] .ua-skills button{min-height:36px}
 .ua-shell[data-tab=play] .ua-result{position:absolute;bottom:calc(100% + 16px);left:8px;right:8px;padding:10px;background:#151d29ed;z-index:5;pointer-events:none}.ua-shell[data-tab=play] .ua-result h3{margin:2px 0;font-size:14px}.ua-shell[data-tab=play] .ua-result strong{font-size:24px}.ua-shell[data-tab=play] .ua-story,.ua-shell[data-tab=play] .ua-content>details{display:none}
 }
+
+.ua-shell[data-tab=play] .ua-stage,.ua-shell[data-tab=play] .ua-actions,.ua-shell[data-tab=play] .ua-actions *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}.ua-actions button{touch-action:none}
