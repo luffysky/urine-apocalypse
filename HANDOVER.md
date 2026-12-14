@@ -105,3 +105,6 @@ Added bounded lateral aim slider and center button, launch offset, smoothed flig
 
 ## V38
 V37 CI 49264507310 in progress at check. Added four lateral depth obstacles, swept depth collision, energy debit, per-run destruction IDs, chain coin bonuses, procedural obstacle meshes and settlement integration. Three unit tests. V38 CI pending. Main droplet only; branch collision, exact swept lateral geometry, material energy refund on blocked movement and visual/browser verification remain open. A07/A08 not formal PASS.
+
+## V39
+V37/V38 CI still running at check. Added mothership invasion dialogue, once-per-run alien verdict, two ending IDs (final gate victory vs failure), ending collection and result text, two unit tests. V39 CI pending. Existing portal animation reused; independent cinematic, survival ending presentation, translation, persistence schema and natural-play E2E still require verification. No formal acceptance increase.
