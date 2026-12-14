@@ -208,3 +208,6 @@ CI 49286278591 completed successfully including unit, build and browser suite. A
 
 ## G09-02 PASS / G09-03 and 04 regression
 CI 49287220032 and 49287922533 completed successfully, including HUD and mouse/touch steering browser coverage. G09-02 automated acceptance PASS. Added four combat regressions for obstacle energy/reward, energy combo, dodge/precision and first-clear reward integrity. G09-03/04 pending new CI and integrated combat verification.
+
+## G09-03/04 combat and G09-05 persistence
+CI 49289310619 success including four new combat regressions. G09-03 automated acceptance PASS; G09-04 combat logic PASS, integrated timed dodge remains pending. Fixed settlement order so canonical save includes current best, preserving record badge; added canonical save assertion to ending browser test. Endless crossing previously covered, full endless settlement still pending.
