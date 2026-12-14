@@ -214,3 +214,6 @@ CI 49289310619 success including four new combat regressions. G09-03 automated a
 
 ## G09-05/06 ending persistence audit
 Found validateProfile discarded endings recorded by recordEnding. Added allowlisted endings to canonical save and regression for both endings and 128.65m best. Prior CI 49291504317 still running at inspection. Full endless settlement and integrated timed boss dodge remain pending.
+
+## Arcade pivot
+Default three-life continuous runner, free steering, first-run swipe tutorial, obstacle collisions consume lives, legacy mode selectable. Arcade bypasses story boss gates; existing story tests must explicitly select legacy mode. CI and actual device testing pending; downward swipe boost and arcade boss integration remain open. G09 paused for new acceptance scope.
