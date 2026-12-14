@@ -54,3 +54,6 @@ V19 CI 49251472798 passed. Added 30 voices, five reward events, ten headlines, t
 
 ## V21
 V20 CI 49252215995 passed. Added 12 achievement rules, live dialogue with 2.2s cooldown and depth priority, one flight event opportunity at 2m, three energy effects, persistent live collection on settlement, achievement/news/complaint expandable archives. Three tests added. V21 CI and browser validation pending. Live dialogue is text only; flight event can replace current dialogue; archive UI basic. D06 not formally accepted.
+
+## V22 / D07
+V21 CI 49252890203 passed. Added responsive dark/gold shell, five navigation tabs, desktop two-column gameplay, mobile layout, wallet header, gameplay-only controls, keyboard hold/release instead of fixed perfect charge, and charge RAF cleanup. Existing renderer stays mounted. V22 CI and browser verification pending; shop cards, visual skill tree, i18n and save hardening remain. No new tests.
