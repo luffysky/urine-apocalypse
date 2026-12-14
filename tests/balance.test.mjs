@@ -1,0 +1,4 @@
+import test from "node:test";import assert from "node:assert/strict";import {initial,launch,settle,buyUpgrade,drinks} from "../lib/economy.mjs";import {depthForEnergy,multiplier} from "../lib/physics.mjs";
+test("free water progression can afford first upgrade",()=>{let s=initial();for(let i=0;i<3;i++){const x=launch(s,0);s=settle(x.profile,depthForEnergy(x.energy*multiplier(65)),65)}assert.ok(s.coins>=100);assert.equal(buyUpgrade(s).level,1)});
+test("paid drinks increase depth at ordinary charge",()=>{const s={...initial(),coins:1000};const depths=drinks.map((_,i)=>depthForEnergy(launch(s,i).energy));assert.ok(depths.every((d,i)=>i===0||d>depths[i-1]))});
+test("perfect free runs remain profitable",()=>{const s=initial(),x=launch(s,0);assert.ok(settle(x.profile,depthForEnergy(x.energy*2.5),93).coins>0)});
