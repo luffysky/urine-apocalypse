@@ -129,3 +129,6 @@ Randomized finite routes and safe pickup lanes integrated. Combo bonus +15 coins
 
 ## Runner bonus corridor and trail
 Three highlighted bonus pickups, +5 coins each, with obstacle-safe lane adjustment. Underground trail updates GPU buffer each frame and increases opacity during boost. Dedicated collision fragments, camera feedback, tests and device acceptance remain pending.
+
+## G05 impact feedback
+24 pooled rock fragments on successful obstacle destruction, stronger burst during active skills, brief camera displacement disabled under reduced-motion preference. Reset on new run. Speed lines and failed-impact feedback remain open; CI and device validation pending.
