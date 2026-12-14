@@ -99,3 +99,6 @@ V34 CI 49262279189 failed new stats assertion; corrected floating-point toleranc
 
 ## V36
 V35 CI 49263016235 verified 45/45 unit and 18/18 browser tests, build success. Restored original TEST_PLAN from SPEC archive and created docs/ACCEPTANCE.md mapping all 45 IDs. Formal PASS 1/45 (B08); other items partial, gap or not run. Prior 0/45 historical checklist retained for history. Priority gaps: aiming/steering, two endings, quality settings, accessibility, physical device performance, typecheck and latest deployment. No new runtime changes this round.
+
+## V37
+Added bounded lateral aim slider and center button, launch offset, smoothed flight steering and movement energy cost, two unit tests. A03/A06 implementation advanced; no formal PASS until CI and visual/input verification. Steering does not yet alter material/object collision paths; localization of new controls pending. V37 CI pending.
