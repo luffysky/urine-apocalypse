@@ -25,3 +25,6 @@ Implemented reusable physics, four unit tests, energy-dependent underground spee
 
 ## D03 V8
 V7 CI run 49247670338 succeeded. Added four drinks, coin rewards, pressure upgrade, persistent profile, active-run launch lock and four economy tests. V8 CI and browser verification pending. Six-meter cap remains; other five stats, equipment, skills and material particles pending. Prices provisional.
+
+## V9
+V8 CI 49247841775 passed. Extended underground to 20m and ten layers; implemented all six upgrade controls and effects, added three tests. V9 CI and browser validation pending. Equipment, SP, skills, material-specific debris and charge HUD range synchronization pending. Balance provisional.
