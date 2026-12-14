@@ -148,3 +148,6 @@ Boss locks nearest lane for 1.2 seconds, HUD marks danger lane, lateral displace
 
 ## G06 counter window
 World-space translucent danger lane and 650ms post-dodge counter window. Active skill during window uses drill damage factor for main strike; existing automatic attacks retained. Dedicated weak-point targeting, tests and device validation pending.
+
+## G07 endless foundations
+Added generateSegment, segmentWindow and spaceStep pure functions, plus three unit tests. Main page still uses finite story route; integration, pooled rendering, post-Earth transition and settlement are pending. No claim of playable endless mode or passing CI.
