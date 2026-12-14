@@ -151,3 +151,6 @@ World-space translucent danger lane and 650ms post-dodge counter window. Active 
 
 ## G07 endless foundations
 Added generateSegment, segmentWindow and spaceStep pure functions, plus three unit tests. Main page still uses finite story route; integration, pooled rendering, post-Earth transition and settlement are pending. No claim of playable endless mode or passing CI.
+
+## G07 integration prototype
+Opt-in endless checkbox preserves default story mode. After mothership defeat at 20m, spaceStep advances beyond boundary; existing pickup and obstacle mesh pools are repositioned per segment. Settlement retains actual depth. Space background only; dedicated space art, prefetch rendering, pickup material synchronization, CI and browser/device validation remain pending.
