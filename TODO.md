@@ -31,3 +31,6 @@ V8 CI 49247841775 passed. Extended underground to 20m and ten layers; implemente
 
 ## V10
 V9 CI 49248269815 passed. Three equipment entries, persistent ownership/equip, 100 SP per run, three active skill buttons and energy bonuses implemented; boost has temporary speed effect. Split/drill are placeholders for distinct physical effects. Two new tests. V10 CI/runtime pending. Evolution tree and balance remain open.
+
+## V11
+V10 CI 49248524227 passed. Six evolution nodes with EP earned every three completed runs, prerequisites and persistence; distinct split visual and drill mesh/speed effect. Split remains visual only, no independent collision. Drill is speed/energy modifier, not mesh excavation. Dedicated skill particles, balance, HUD synchronization and browser verification remain open. Two new tests; V11 CI pending.
