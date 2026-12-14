@@ -4,7 +4,7 @@ test("paid drink deducts once",()=>{const x=launch({...initial(),coins:50},1);as
 test("upgrade deducts and boosts",()=>{const x=buyUpgrade({...initial(),coins:100});assert.equal(x.coins,0);assert.equal(x.level,1);assert.ok(Math.abs(launch(x,0).energy-120)<1e-8)});
 test("settlement",()=>assert.equal(settle(initial(),6,93).coins,142));
 
-test("new stats",()=>{const s=buyStat({...initial(),coins:100},"capacity");assert.equal(s.coins,0);assert.equal(s.stats.capacity,1);assert.equal(launch(s,0).energy,114)});
+test("new stats",()=>{const s=buyStat({...initial(),coins:100},"capacity");assert.equal(s.coins,0);assert.equal(s.stats.capacity,1);assert.ok(Math.abs(launch(s,0).energy-114)<1e-8)});
 test("control and perception",()=>{assert.equal(effectiveCharge({stats:{control:2}},89),93);assert.equal(reward(6,93,{stats:{perception:1}}),146)});
 
 test("equipment ownership",()=>{const s=equip({...initial(),coins:250},1);assert.equal(s.coins,0);assert.equal(launch(s,0).energy,120);assert.equal(equip(s,1).coins,0)});
