@@ -162,3 +162,6 @@ Added 1.2s starfield fade, delayed planet reveal and one-time space arrival audi
 
 ## G06 precision counter
 Weakpoint lane opposite danger (center or right), 650ms dodge window, skill required, 2.5x base strike factor before armor. HUD indicates lane; unit test added. CI and playability pending.
+
+## G07 live Earth fracture
+Reused chapter 4 Earth debris and blast for first 3.2s of endless travel without pausing movement. CI 49278841805 confirmed success for earlier title correction; current transition and endless tests remain pending. Visual segment overlap still open.
