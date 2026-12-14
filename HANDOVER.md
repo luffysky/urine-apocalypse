@@ -210,3 +210,6 @@ Default three-life continuous runner, free steering, first-run swipe tutorial, o
 
 ## Arcade V0.34
 Added downward swipe boost (1.2s, double travel), collision recovery (1s), red damage flash and tutorial text. Added unit regression. CI 49292740200 still running at inspection; legacy browser tests need mode selection and arcade integration coverage. Physical gesture verification pending.
+
+## Arcade V0.35
+Four obstacle variants with different scale/color and collision radius, distance-based speed .8–2.4 m/s (boost doubles), escape-lane regression. Existing mesh pool reused; obstacle count remains four per segment, distinct geometry and density progression pending. CI 49293118482 was running at inspection; no new acceptance PASS claimed.
