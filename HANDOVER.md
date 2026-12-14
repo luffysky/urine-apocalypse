@@ -165,3 +165,6 @@ Weakpoint lane opposite danger (center or right), 650ms dodge window, skill requ
 
 ## G07 live Earth fracture
 Reused chapter 4 Earth debris and blast for first 3.2s of endless travel without pausing movement. CI 49278841805 confirmed success for earlier title correction; current transition and endless tests remain pending. Visual segment overlap still open.
+
+## Endless regression triage
+CI 49279006744: 18 browser passes, 2 endless settlement timeouts. Added live depth telemetry, minimum space speed .65 and exhausted-run gate escape. Boundary test now measures live crossing; separate endless settlement regression remains required. Root cause not yet confirmed; rerun pending.
