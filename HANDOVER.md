@@ -213,3 +213,6 @@ Added downward swipe boost (1.2s, double travel), collision recovery (1s), red d
 
 ## Arcade V0.35
 Four obstacle variants with different scale/color and collision radius, distance-based speed .8–2.4 m/s (boost doubles), escape-lane regression. Existing mesh pool reused; obstacle count remains four per segment, distinct geometry and density progression pending. CI 49293118482 was running at inspection; no new acceptance PASS claimed.
+
+## Arcade V0.36
+Added random life and shield supplies after first 20m, max three lives, nonstacking shield absorbs collision, HUD shield indicator, unit regression. CI 49294471137 still running at inspection. Preview supply type may differ before segment activation; synchronize next iteration. Obstacle density and independent geometry still pending. No new PASS claimed.
