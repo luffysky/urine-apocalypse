@@ -17,3 +17,5 @@
 .ua-world canvas{touch-action:none;cursor:grab;display:block}.ua-world canvas:active{cursor:grabbing}.ua-shell .ua-view-reset{position:absolute;right:10px;top:10px;min-height:36px;width:36px;padding:0;background:#101620b8;font-size:23px;z-index:2}
 
 .ua-pace{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.ua-pace button{padding:4px;min-height:32px;margin:0;font-size:12px}.ua-pace button[aria-pressed=true]{background:#e7b84e;color:#15191f}
+
+.ua-world{position:relative;touch-action:none;pointer-events:auto;overscroll-behavior:none}.ua-world canvas{width:100%;height:100%;touch-action:none}.ua-stage-label{pointer-events:none}
