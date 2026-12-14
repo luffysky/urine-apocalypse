@@ -205,3 +205,6 @@ CI 49286278591: npm install, unit tests, production build and Chromium install P
 
 ## G09-01 PASS / G09-02 and 03 coverage
 CI 49286278591 completed successfully including unit, build and browser suite. Added runner-controls browser test for mouse/touch drag and keyboard skill SP debit. New HUD CI 49287220032 still running at inspection; new controls regression not yet verified.
+
+## G09-02 PASS / G09-03 and 04 regression
+CI 49287220032 and 49287922533 completed successfully, including HUD and mouse/touch steering browser coverage. G09-02 automated acceptance PASS. Added four combat regressions for obstacle energy/reward, energy combo, dodge/precision and first-clear reward integrity. G09-03/04 pending new CI and integrated combat verification.
