@@ -103,3 +103,6 @@ V31 CI 49260522148 passed all 18 browser cases. Software-rendered CI baseline de
 
 ## V34
 V32 and V33 CI passed (18 browser cases each). V33 measured 28 geometries vs 285, desktop 13 FPS and mobile emulation 15 FPS vs 13/13 in V32 software rendering. Equipped baseline cleared in 61 runs; free route did not clear in 100. Tuned live upgrade cost slope 75→40 and energy growth pressure .12→.20, capacity .08→.14, density .06→.12, efficiency .05→.10. Updated regression expectations, added improvement assertion and assumed 30/45/60-second timing scenarios. V34 CI pending; actual 30-minute playtime, continuous play and SPEC audit remain unverified.
+
+## V35
+V34 CI 49262279189 failed new stats assertion; corrected floating-point tolerance and synchronized updated stat percentages in all three locale strings. Model output free route 35 runs, equipped route 20 runs, estimated 10/15/20 minutes at assumed 30/45/60 seconds per run. Extended ending E2E to three consecutive clears and reload persistence. V35 CI pending. No actual timed natural playthrough, physical device benchmark or formal SPEC audit yet.
