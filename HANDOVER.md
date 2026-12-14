@@ -48,3 +48,6 @@ V16 CI 49250545847 and V17 CI 49250756773 passed. Added procedural boss models, 
 
 ## V19
 V18 CI 49250979854 passed. Added attack warning, matching skill 75% damage reduction, cooperative branch attacks, distinct ceramic/wave/beam effects and timed portal visibility. Two tests added. V19 CI and browser verification pending; full cinematic teleport and balance still pending.
+
+## V20 / D06
+V19 CI 49251472798 passed. Added 30 voices, five reward events, ten headlines, three complaints, persistent collection and 人機共犯 achievement; integrated settlement and collection UI. Three tests added. Content is post-run, not live dialogue; events currently coin bonuses only, full achievement set and dedicated news/complaint archive UI pending. V20 CI and browser verification pending.
