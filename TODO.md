@@ -184,3 +184,6 @@ Added reusable preview pool (18 pickups, 4 obstacles) for next segment within 6m
 
 ## G08 immersive HUD first pass
 Flight-only layout hides navigation and charge controls on mobile, expands viewport, overlays live depth/energy/dialogue, retains steering, pace, skill and boss controls. Browser and physical-device verification pending.
+
+## G08-03 live rewards
+Added per-run combo and collected bonus coins HUD, reset per launch, pickup and destruction reward animation, reduced-motion fade. Earlier CI 49281792890 passed; current HUD visual and regression tests pending. Counter excludes settlement-only rewards.
