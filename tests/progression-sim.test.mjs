@@ -1,0 +1,2 @@
+import test from "node:test";import assert from "node:assert/strict";import {simulate} from "../lib/progression-sim.mjs";
+test("zero-start simulation progresses without negative coins",()=>{const h=simulate(100);assert.ok(h.length>1);assert.ok(h.every(x=>x.coins>=0));assert.ok(h.at(-1).depth>h[0].depth);console.log("Progression model:",JSON.stringify({runs:h.length,firstDepth:h[0].depth,lastDepth:h.at(-1).depth,cleared:h.at(-1).depth===20}))});
