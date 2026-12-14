@@ -1,0 +1,3 @@
+import test from "node:test";import assert from "node:assert/strict";import {endingFor,recordEnding,alienVerdict} from "../lib/endings.mjs";
+test("two outcomes at final gate",()=>{assert.equal(endingFor(20,["mothership"]),"apocalypse");assert.equal(endingFor(20,[]),"earthSurvives");assert.equal(endingFor(19,[]),null)});
+test("ending collection and verdict are repeat safe",()=>{const p=recordEnding(recordEnding({},"apocalypse"),"apocalypse");assert.deepEqual(p.endings,["apocalypse"]);assert.equal(alienVerdict(["mothership"],false),"外星人：我要驗牌！");assert.equal(alienVerdict(["mothership"],true),null)});
