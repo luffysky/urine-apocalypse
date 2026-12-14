@@ -156,3 +156,6 @@ Added e2e/endless.spec.mjs: verifies default story mode, opt-in, high-energy lau
 
 ## G07 transition
 Added 1.2s starfield fade, delayed planet reveal and one-time space arrival audio/text. Movement remains active. Full Earth fracture transition in endless mode and seamless visual segment preloading remain open. CI 49278841805 still running when checked.
+
+## G05 speed feedback
+32 reusable speed lines during rush or boost, blocked penetration audio/text when obstacle truncates movement and exhausts energy. Browser and visual acceptance pending. CI 49278841805 still in progress at check.
