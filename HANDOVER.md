@@ -66,3 +66,6 @@ V23 CI 49253876039 passed. Added version 2 save schema, legacy migration, previo
 
 ## V25
 V24 CI 49255197014 passed. Added zh-TW/zh-CN/en dictionary, persisted language selector, translated navigation, item names, archive voices/news/complaints/achievements and document language. Two tests added. Dynamic combat status, live dialogue strings, mixed HUD labels, descriptions and event messages still need localization. Skill art/audio differentiation pending. V25 CI and browser verification pending; D07 remains open.
+
+## V26
+V25 CI 49256301685 passed. Extended dynamic HUD and combat translation, live dialogue, save messages, attribute descriptions and event names; added three SVG skill icons and material-dependent oscillator waveforms. One dynamic translation test added. V26 CI/browser pending; remaining untranslated labels/material names and dedicated boss sound design require audit. D07 not formally accepted.
