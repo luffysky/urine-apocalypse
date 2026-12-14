@@ -168,3 +168,6 @@ Reused chapter 4 Earth debris and blast for first 3.2s of endless travel without
 
 ## Endless regression triage
 CI 49279006744: 18 browser passes, 2 endless settlement timeouts. Added live depth telemetry, minimum space speed .65 and exhausted-run gate escape. Boundary test now measures live crossing; separate endless settlement regression remains required. Root cause not yet confirmed; rerun pending.
+
+## G07 visual overlap
+Added reusable preview pool (18 pickups, 4 obstacles) for next segment within 6m lookahead; active collision route remains unchanged until boundary. Corridor follows space segment. CI 49281792890 in progress; visual continuity and boundary collision still require verification.
