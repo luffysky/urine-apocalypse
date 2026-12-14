@@ -225,3 +225,6 @@ Six depth biomes, pooled 16 side decorations with six reusable geometries and bi
 
 ## Arcade V0.39
 Added vertical HUD minimap showing next 6m hazards and supplies, current biome and aim marker, including prefetched segment. Pending CI, mobile layout and performance validation; marker represents target aim rather than actual drop position. Full world overview not yet implemented.
+
+## Multi-location expansion
+Approved planning: see docs/LOCATIONS_SPEC.md M01–M12. First release bathroom/forest/snow/volcano. Finish arcade regression before integrating expansion. All M items planned, not implemented; unlock thresholds provisional.
