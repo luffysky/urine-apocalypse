@@ -55,3 +55,6 @@ Added three boss definitions, proportional armor, energy damage, skill modifiers
 
 ## V18
 V16 CI 49250545847 and V17 CI 49250756773 passed. Added procedural boss models, scale-in entrance, rotating mothership portal, periodic energy counterattacks (3/12/20 every 1.2 seconds), battle status and HUD cleanup on victory. V18 CI pending. Models are placeholders; no actual teleport sequence, independent collision, distinct attack animations or split branch combat yet. No new tests this round.
+
+## V19
+V18 CI 49250979854 passed. Added attack warning, matching skill 75% damage reduction, cooperative branch attacks, distinct ceramic/wave/beam effects and timed portal visibility. Two tests added. V19 CI and browser verification pending; full cinematic teleport and balance still pending.
