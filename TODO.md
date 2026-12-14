@@ -34,3 +34,6 @@ V9 CI 49248269815 passed. Three equipment entries, persistent ownership/equip, 1
 
 ## V11
 V10 CI 49248524227 passed. Six evolution nodes with EP earned every three completed runs, prerequisites and persistence; distinct split visual and drill mesh/speed effect. Split remains visual only, no independent collision. Drill is speed/energy modifier, not mesh excavation. Dedicated skill particles, balance, HUD synchronization and browser verification remain open. Two new tests; V11 CI pending.
+
+## V12
+V11 CI 49248720209 passed. Incremental resistance, drill 35% cost reduction, two independent split depth/energy budgets, deepest branch settlement, skill-colored particles and control HUD synchronization implemented. Three tests added. V12 CI/runtime pending. Split uses layered resistance, not object collision; repeated split replaces prior branches. Economy balance and material debris pending.
