@@ -118,3 +118,6 @@ V37 CI 49264507310 in progress at check. Added four lateral depth obstacles, swe
 
 ## V39
 V37/V38 CI still running at check. Added mothership invasion dialogue, once-per-run alien verdict, two ending IDs (final gate victory vs failure), ending collection and result text, two unit tests. V39 CI pending. Existing portal animation reused; independent cinematic, survival ending presentation, translation, persistence schema and natural-play E2E still require verification. No formal acceptance increase.
+
+## R01/R02 visual rework
+User physical Android screenshots showed long scrolling controls, text selection on hold and unsatisfactory bathroom art. Added portrait viewport layout, compact skills, result overlay, touch selection prevention and first-person camera. R02 adds rounded tank geometry, ceramic clearcoat, warm lights, tile variation, shelf props and tapered droplet geometry. Procedural art only; CI, actual device screenshot, long press and visual approval pending. R03 underground and R04 HUD redesign remain open.
