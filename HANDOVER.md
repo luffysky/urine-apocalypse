@@ -159,3 +159,6 @@ Added 1.2s starfield fade, delayed planet reveal and one-time space arrival audi
 
 ## G05 speed feedback
 32 reusable speed lines during rush or boost, blocked penetration audio/text when obstacle truncates movement and exhausts energy. Browser and visual acceptance pending. CI 49278841805 still in progress at check.
+
+## G06 precision counter
+Weakpoint lane opposite danger (center or right), 650ms dodge window, skill required, 2.5x base strike factor before armor. HUD indicates lane; unit test added. CI and playability pending.
