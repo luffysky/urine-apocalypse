@@ -84,3 +84,6 @@ V29 CI 49259644835 was still running when checked. Added next-boss depth gate fo
 
 ## V31
 V29 CI 49259644835 passed with 14 browser cases. V30 run 49260175281 unit tests and build passed, browser tests still running; logs unavailable (404). Added hidden canvas size guard and render skip, oscillator/gain disconnect on end, FPS and renderer geometry/texture counters, two browser scenarios per project for tab-switch resource stability and live boost SP debit. V31 CI pending. GPU counters do not measure total heap or physical device performance; natural progression duration and full skill counter coverage remain open.
+
+## V32
+V30 CI 49260175281 passed (14 browser cases). Free perfect-water simulation: 100 runs, first depth 5.8076923, final depth 17.3299392, no clear. V31 CI 49260522148 still running at check. Added equipped/paid-drink strategy comparison without altering live economy, one model test, expanded live skill debit test to split/drill/insufficient SP. V32 CI pending. Balance target remains open; continuous play and formal SPEC acceptance not completed.
