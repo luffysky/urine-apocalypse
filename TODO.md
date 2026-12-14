@@ -112,3 +112,6 @@ V35 CI 49263016235 verified 45/45 unit and 18/18 browser tests, build success. R
 
 ## V37
 Added bounded lateral aim slider and center button, launch offset, smoothed flight steering and movement energy cost, two unit tests. A03/A06 implementation advanced; no formal PASS until CI and visual/input verification. Steering does not yet alter material/object collision paths; localization of new controls pending. V37 CI pending.
+
+## V38
+V37 CI 49264507310 in progress at check. Added four lateral depth obstacles, swept depth collision, energy debit, per-run destruction IDs, chain coin bonuses, procedural obstacle meshes and settlement integration. Three unit tests. V38 CI pending. Main droplet only; branch collision, exact swept lateral geometry, material energy refund on blocked movement and visual/browser verification remain open. A07/A08 not formal PASS.
