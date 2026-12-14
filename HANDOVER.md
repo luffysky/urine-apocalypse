@@ -117,3 +117,6 @@ R02 CI 49267149809 success. Replaced smooth underground slabs with subdivided ir
 
 ## Gameplay experience revision
 User reports single-action gameplay lacks engagement. Added selectable precision/cruise/rush main-droplet flight pacing (.35/.65/1.5), reset each launch, compact controls during flight. This is an initial interaction aid, not a complete gameplay redesign. Need active obstacle navigation, collectible routes, telegraphed dodge/weakpoint boss mechanics, natural playtime and mobile viewport verification. CI pending; branch pacing unchanged.
+
+## Integrated Pee Run G02/G03 prototype
+Original launch now transitions into downward tracking view; canvas drag steers during underground flight, camera drag remains before launch. 18 randomized lane pickups per run (gold +10, energy +25), collected by swept depth crossing and lateral proximity. Standalone prototype retained at /pee-run but removed from main header. Existing finite 20m chapter/boss gates remain; infinite generation, telegraphed obstacles, touch/CI and balance verification pending.
