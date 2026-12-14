@@ -136,3 +136,6 @@ Screen-aligned underground camera, lane separators, accelerated lateral response
 
 ## Runner G03/G04
 Randomized finite routes and safe pickup lanes integrated. Combo bonus +15 coins every third consecutive pickup; missed pickup resets streak. Upcoming obstacles within 2m pulse red. Four runner unit tests authored; CI/device validation pending. Special paths, dedicated impact FX and endless generation remain open.
+
+## Runner bonus corridor and trail
+Three highlighted bonus pickups, +5 coins each, with obstacle-safe lane adjustment. Underground trail updates GPU buffer each frame and increases opacity during boost. Dedicated collision fragments, camera feedback, tests and device acceptance remain pending.
